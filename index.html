@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pizza Delight</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍕 Pizza Delight</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Welcome to Pizza Delight!</h1>
+    <p>Delicious pizzas made fresh with love.</p>
+    <button onclick="scrollToMenu()">View Menu</button>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="pizza-card">
+        <img src="https://via.placeholder.com/200x150?text=Margherita" alt="Margherita Pizza">
+        <h3>Margherita</h3>
+        <p>Classic cheese & tomato</p>
+        <p>$8.99</p>
+      </div>
+      <div class="pizza-card">
+        <img src="https://via.placeholder.com/200x150?text=Pepperoni" alt="Pepperoni Pizza">
+        <h3>Pepperoni</h3>
+        <p>Spicy pepperoni & cheese</p>
+        <p>$10.99</p>
+      </div>
+      <div class="pizza-card">
+        <img src="https://via.placeholder.com/200x150?text=Veggie" alt="Veggie Pizza">
+        <h3>Veggie</h3>
+        <p>Fresh vegetables & herbs</p>
+        <p>$9.99</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="tel" placeholder="Phone Number" required />
+      <select required>
+        <option value="">Select Pizza</option>
+        <option value="Margherita">Margherita</option>
+        <option value="Pepperoni">Pepperoni</option>
+        <option value="Veggie">Veggie</option>
+      </select>
+      <input type="number" placeholder="Quantity" min="1" value="1" required />
+      <button type="submit">Order Now</button>
+    </form>
+    <div id="confirmation" class="hidden">Thank you for your order!</div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pizza Delight. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
